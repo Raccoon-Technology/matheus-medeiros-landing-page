@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { GALERIA, GALERIA_FILTROS, type GaleriaItem } from "@/lib/data";
 
 export default function Gallery() {
@@ -75,11 +76,12 @@ export default function Gallery() {
               >
                 {thumb && (
                   <>
-                    <span
-                      role="img"
-                      aria-label={g.titulo}
-                      className="absolute inset-0 bg-cover bg-center"
-                      style={{ backgroundImage: `url("${thumb}")` }}
+                    <Image
+                      src={thumb}
+                      alt={g.titulo}
+                      fill
+                      sizes="(min-width: 1080px) 200px, 50vw"
+                      className="object-cover"
                     />
                     <span className="absolute inset-0 bg-navy/38" />
                   </>

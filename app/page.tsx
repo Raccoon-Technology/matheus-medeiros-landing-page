@@ -6,8 +6,7 @@ import Sobre from "@/components/Sobre";
 import Modalidades from "@/components/Modalidades";
 import Horarios from "@/components/Horarios";
 import Particulares from "@/components/Particulares";
-// Galeria pronta em components/Gallery.tsx, mas oculta até termos fotos reais do instrutor.
-// import Gallery from "@/components/Gallery";
+import Gallery from "@/components/Gallery";
 import Contato from "@/components/Contato";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
@@ -23,7 +22,7 @@ export default function Home() {
         <Modalidades />
         <Horarios />
         <Particulares />
-        {/* <Gallery /> */}
+        <Gallery />
         <Contato />
       </main>
       <Footer />

@@ -20,8 +20,7 @@ export const NAV = [
   { href: "#modalidades", label: "Modalidades" },
   { href: "#horarios", label: "Horários" },
   { href: "#particulares", label: "Particulares" },
-  // Galeria fica oculta até termos as fotos reais do Matheus.
-  // { href: "#galeria", label: "Galeria" },
+  { href: "#galeria", label: "Galeria" },
   { href: "#contato", label: "Contato" },
 ];
 
@@ -124,22 +123,17 @@ export type GaleriaItem = {
   credit?: string;
 };
 
-// Galeria: seção ainda oculta no site (sem fotos reais do instrutor).
-// Mantida aqui pronta para ativar — ver components/Gallery.tsx e app/page.tsx.
 export const GALERIA: GaleriaItem[] = [
-  { cat: "Aulas", titulo: "Manopla: precisão antes de força", src: "https://images.unsplash.com/photo-1606335543042-57c525922933?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Campeonatos", titulo: "A caminho do ringue", src: "https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Graduações", titulo: "Exame de faixa", src: "https://images.unsplash.com/photo-1555597408-26bc8e548a46?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Vídeos", titulo: "Boxe: combinação de jab, direto e cruzado", video: true, src: "https://assets.mixkit.co/videos/40948/40948-360.mp4", thumb: "https://assets.mixkit.co/videos/40948/40948-thumb-360-0.jpg", credit: "Vídeo via Mixkit" },
-  { cat: "Aulas", titulo: "Turma de Boxe em dia de treino", src: "https://images.unsplash.com/photo-1611816153165-fed23698666d?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Campeonatos", titulo: "Noite de luta", src: "https://images.unsplash.com/photo-1486215397028-cb4f31efea3e?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Graduações", titulo: "Entrega de graduação", src: "https://images.unsplash.com/photo-1525198104776-f6e8a873f9b7?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Aulas", titulo: "Trabalho de ringue: distância e deslocamento", src: "https://images.unsplash.com/photo-1726867825984-0582b27728b8?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Vídeos", titulo: "Krav Maga: defesa contra agarramento", video: true, src: "https://assets.mixkit.co/videos/45881/45881-360.mp4", thumb: "https://assets.mixkit.co/videos/45881/45881-thumb-360-2.jpg", credit: "Vídeo via Mixkit" },
-  { cat: "Campeonatos", titulo: "Segundo round", src: "https://images.unsplash.com/photo-1495555687398-3f50d6e79e1e?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Aulas", titulo: "Luvas prontas para mais uma aula", src: "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Graduações", titulo: "Turma graduada", src: "https://images.unsplash.com/photo-1602827114685-efbb2717da9f?auto=format&fit=crop&w=1000&q=80", credit: "Foto via Unsplash" },
-  { cat: "Vídeos", titulo: "Sparring leve entre alunos", video: true, src: "https://assets.mixkit.co/videos/40954/40954-360.mp4", thumb: "https://assets.mixkit.co/videos/40954/40954-thumb-360-0.jpg", credit: "Vídeo via Mixkit" },
+  { cat: "Graduações", titulo: "Turma feminina de Kickboxing", src: "/assets/galeria/graduacao-01-turma-feminina.jpg" },
+  { cat: "Graduações", titulo: "Turma reunida após o treino", src: "/assets/galeria/graduacao-02-turma-geral.jpg" },
+  { cat: "Graduações", titulo: "Turma reunida após o treino", src: "/assets/galeria/graduacao-03-turma-geral.jpg" },
+  { cat: "Graduações", titulo: "Turma reunida após o treino", src: "/assets/galeria/graduacao-04-turma-geral.jpg" },
+  { cat: "Aulas", titulo: "Turma infantil e juvenil de Kickboxing", src: "/assets/galeria/aulas-01-turma-infantil.jpg" },
+  { cat: "Aulas", titulo: "Sparring: trabalho de pernas e chutes", src: "/assets/galeria/aulas-02-sparring.jpg" },
+  { cat: "Aulas", titulo: "Sparring: defesa e contra-ataque", src: "/assets/galeria/aulas-03-sparring.jpg" },
+  { cat: "Aulas", titulo: "Trabalho de manoplas", src: "/assets/galeria/aulas-04-pad-work.jpg" },
+  { cat: "Aulas", titulo: "Chute no aparador com o instrutor", src: "/assets/galeria/aulas-05-chute-aparador.jpg" },
+  { cat: "Aulas", titulo: "Sparring entre alunos", src: "/assets/galeria/aulas-06-sparring.jpg" },
 ];
 
 export const GALERIA_FILTROS = ["Todas", "Graduações", "Aulas", "Campeonatos", "Vídeos"] as const;

@@ -24,7 +24,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Matheus Medeiros | Instrutor de Kickboxing, Boxe e Krav Maga",
   description:
-    "Aulas de Kickboxing, Boxe e Krav Maga em Manaus com o instrutor Matheus Medeiros. Aulas na academia FGT e aulas particulares.",
+    "Aulas de Kickboxing, Boxe e Krav Maga em Manaus com o instrutor Matheus Medeiros. Aulas em grupo e particulares.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
