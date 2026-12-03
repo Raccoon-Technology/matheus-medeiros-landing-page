@@ -129,11 +129,11 @@ export const GALERIA: GaleriaItem[] = [
   { cat: "Graduações", titulo: "Turma reunida após o treino", src: "/assets/galeria/graduacao-03-turma-geral.jpg" },
   { cat: "Graduações", titulo: "Turma reunida após o treino", src: "/assets/galeria/graduacao-04-turma-geral.jpg" },
   { cat: "Aulas", titulo: "Turma infantil e juvenil de Kickboxing", src: "/assets/galeria/aulas-01-turma-infantil.jpg" },
-  { cat: "Aulas", titulo: "Sparring: trabalho de pernas e chutes", src: "/assets/galeria/aulas-02-sparring.jpg" },
-  { cat: "Aulas", titulo: "Sparring: defesa e contra-ataque", src: "/assets/galeria/aulas-03-sparring.jpg" },
+  { cat: "Aulas", titulo: "Treino de kickboxing: trabalho de pernas e chutes", src: "/assets/galeria/aulas-02-sparring.jpg" },
+  { cat: "Aulas", titulo: "Treino de kickboxing: defesa e contra-ataque", src: "/assets/galeria/aulas-03-sparring.jpg" },
   { cat: "Aulas", titulo: "Trabalho de manoplas", src: "/assets/galeria/aulas-04-pad-work.jpg" },
   { cat: "Aulas", titulo: "Chute no aparador com o instrutor", src: "/assets/galeria/aulas-05-chute-aparador.jpg" },
-  { cat: "Aulas", titulo: "Sparring entre alunos", src: "/assets/galeria/aulas-06-sparring.jpg" },
+  { cat: "Aulas", titulo: "Treino entre alunos", src: "/assets/galeria/aulas-06-sparring.jpg" },
 ];
 
 // "Campeonatos" e "Vídeos" ficam ocultos até termos conteúdo nessas categorias.
