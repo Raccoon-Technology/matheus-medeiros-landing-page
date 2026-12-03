@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  experimental: {
+    agentUpgrade: "security",
+  },
   // Permite testar o site pelo IP local (celular na mesma rede) em dev.
   allowedDevOrigins: ["192.168.1.12"],
   images: {
