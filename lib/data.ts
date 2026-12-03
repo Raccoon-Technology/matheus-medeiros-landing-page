@@ -136,7 +136,8 @@ export const GALERIA: GaleriaItem[] = [
   { cat: "Aulas", titulo: "Sparring entre alunos", src: "/assets/galeria/aulas-06-sparring.jpg" },
 ];
 
-export const GALERIA_FILTROS = ["Todas", "Graduações", "Aulas", "Campeonatos", "Vídeos"] as const;
+// "Campeonatos" e "Vídeos" ficam ocultos até termos conteúdo nessas categorias.
+export const GALERIA_FILTROS = ["Todas", "Graduações", "Aulas"] as const;
 
 export const ENDERECO = {
   nome: "Matheus Medeiros",
